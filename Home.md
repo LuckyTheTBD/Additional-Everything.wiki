@@ -1,7 +1,7 @@
 Welcome to the Additional Everything datapack wiki! 
 This has all the features in the latest release of the datapack.
 
-Enchantments
+[Enchantments](https://github.com/LuckyTheTBD/Additional-Everything/wiki/Enchantments)
 
 Crafting Recipes
 
