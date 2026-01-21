@@ -3,6 +3,8 @@ This has all the features in the latest release of the datapack.
 
 [Enchantments](https://github.com/LuckyTheTBD/Additional-Everything/wiki/Enchantments)
 
+[Legendary Enchantments](https://github.com/LuckyTheTBD/Additional-Everything/wiki/Legendary-Enchantments)
+
 [Crafting Recipes](https://github.com/LuckyTheTBD/Additional-Everything/wiki/Crafting-Recipes)
 
 [The Ender Abyss](https://github.com/LuckyTheTBD/Additional-Everything/wiki/The-Ender-Abyss)
