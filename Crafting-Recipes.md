@@ -62,3 +62,11 @@
 
 ## Strength Essence:
 <img width="261" height="267" alt="image" src="https://github.com/user-attachments/assets/26cc7fd6-7984-4bb5-bc63-26df3b575513" />
+
+# Master Altar Recipes
+
+## Heavenly Enchanted Book
+<img width="271" height="262" alt="image" src="https://github.com/user-attachments/assets/afdee520-1aa0-4c0d-b535-a15f07d1156d" />
+
+### Craft this at the altar with gold blocks leading to it.
+### Those things around the elytra are Heavenly Shards.
