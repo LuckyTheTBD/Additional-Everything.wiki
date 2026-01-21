@@ -21,3 +21,6 @@ This structure contains Heavenly Shards
 ### Fake Heavenly Island
 
 This structure looks exactly like the heavenly island, except instead of gold blocks there is obsidian.
+
+### Master Altar
+This mysterious structure spawns at 0, 0
