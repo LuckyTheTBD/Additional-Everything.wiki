@@ -63,7 +63,7 @@
 ## Strength Essence:
 <img width="261" height="267" alt="image" src="https://github.com/user-attachments/assets/26cc7fd6-7984-4bb5-bc63-26df3b575513" />
 
-# Master Altar Recipes
+# [Master Altar](https://github.com/LuckyTheTBD/Additional-Everything/wiki/The-Ender-Abyss#master-altar) Recipes
 
 ## Heavenly Enchanted Book
 <img width="271" height="262" alt="image" src="https://github.com/user-attachments/assets/afdee520-1aa0-4c0d-b535-a15f07d1156d" />
