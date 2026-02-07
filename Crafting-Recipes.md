@@ -1,5 +1,3 @@
-# Crafting Recipes
-
 # Crafting Table Recipes
 
 ## Heart Tome: 
