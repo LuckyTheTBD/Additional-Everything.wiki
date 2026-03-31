@@ -1,8 +1,5 @@
 # Crafting Table Recipes
 
-## Heart Tome: 
-<img width="266" height="266" alt="image" src="https://github.com/user-attachments/assets/b61cc837-696c-4729-a548-f5b97ff08a5d" />
-
 ## Subspace Wormhole Generator: 
 <img width="261" height="266" alt="image" src="https://github.com/user-attachments/assets/c2072a82-fc17-4d7b-9175-01a856a67b04" />
 
@@ -26,9 +23,6 @@
 
 ## Regeneration Enchanted Book:
 <img width="265" height="264" alt="image" src="https://github.com/user-attachments/assets/6fcd88e3-e08d-4506-974c-f76f9fd61012" />
-
-## Protective Enchanted Book:
-<img width="264" height="266" alt="image" src="https://github.com/user-attachments/assets/01f6ebe4-3b36-46e7-a0ea-8c87940b5894" />
 
 ## Owl Eyes Enchanted Book:
 <img width="266" height="91" alt="image" src="https://github.com/user-attachments/assets/297ca8a9-9e4f-4d0b-9177-5b37ec92ef79" />
@@ -57,9 +51,6 @@
 <img width="260" height="266" alt="image" src="https://github.com/user-attachments/assets/d5cc93e3-0d47-4ba9-8909-c2ecec36939a" />
 
 ### Note: Those are NOT echo shards, they are dragon shards found in the Dragon Sanctuary structure
-
-## Strength Essence:
-<img width="261" height="267" alt="image" src="https://github.com/user-attachments/assets/26cc7fd6-7984-4bb5-bc63-26df3b575513" />
 
 # [Master Altar](https://github.com/LuckyTheTBD/Additional-Everything/wiki/The-Ender-Abyss#master-altar) Recipes
 
