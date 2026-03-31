@@ -21,7 +21,3 @@ Owl Eyes: Gives Night Vision when worn. Goes on your helmet
 Health Boost: Increases your max health by 2 hearts. Goes on your chestplate
 
 Regen: Gives Regeneration when worn. Goes on your chestplate
-
-### Other
-
-Protective: Gives Resistance when in offhand. Goes on your shield
