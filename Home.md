@@ -3,7 +3,7 @@
 
 [Enchantments](https://github.com/LuckyTheTBD/Additional-Everything/wiki/Enchantments)
 
-[Legendary Enchantments](https://github.com/LuckyTheTBD/Additional-Everything/wiki/Legendary-Enchantments)
+[Legendary Enchantments](https://github.com/LuckyTheTBD/Additional-Everything/wiki/Legendary-and-Rare-Enchantments)
 
 [Crafting Recipes](https://github.com/LuckyTheTBD/Additional-Everything/wiki/Crafting-Recipes)
 
