@@ -13,7 +13,7 @@ The Boots give Invisibility and Fire Resistance
 
 Having the Full set buffs every effect level by one.
 
-Full set effects
+### Full set effects
 
 Water Breathing 2, Dolphins Grace 2
 
