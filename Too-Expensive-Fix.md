@@ -1,0 +1,1 @@
+**To fix the too expensive message on the anvil, hold the item that is "too expensive", do /trigger too_expensive, and it will no longer be too expensive.**
