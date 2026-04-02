@@ -2,9 +2,13 @@
 
 The Legendary armor is protected by an extremely powerful guardian in structures 
 anywhere from 0 to 5,000 blocks away from spawn in the overworld.
+
 The Helmet gives Water Breathing and Dolphin's Grace while worn.
+
 The Chestplate gives Strength 2 and Resistance 1 while worn.
+
 The Leggings give Speed 2 and Haste 2
+
 The Boots give Invisibility and Fire Resistance
 
 Having the Full set buffs every effect level by one.
