@@ -1,10 +1,14 @@
 # Legendary Enchantments
 
-**Heavenly: Jump and hold shift to launch yourself in the direction you are looking. 15s Cooldown. Goes on helmet.**
+**Heavenly: Jump and hold shift to launch yourself in the direction you are looking. 15s Cooldown. Goes on your helmet. See crafting recipes for obtaining.**
 
-**Invulnerable: Gives permanent Resistance II. Goes on chestplate. Get from an E-Scroll.**
+**Invulnerable: Gives permanent Resistance 1. Goes on your chestplate. Get from an E-Scroll.**
 
-**Compound: Gives 40% of the power of Breach and Density per level. Goes on your mace. Max level is 4. Example, at level 4 it gives the power of 40% of Breach 4 and 40% of the power of Density 5. Get from an E-Scroll**
+**Compound: Gives 60% of the power of Breach and Density per level. Goes on your mace. Get from an E-Scroll**
+
+**Combo: When comboing an ememy each hit does more and more damage, starting at a combo of 3 hits and ending at a combo of 12 hits. Goes on swords or axes. Get from an E-Scroll**
+
+**Berserk: When you hit a player gain Strength 3 for 5 seconds. Has a one-minute cooldown. Goes on your chestplate. Get from an E-Scroll**
 
 # Rare Enchantments
 
@@ -12,7 +16,15 @@
 
 **Thunderlord: You have a 33% chance to strike your enemy with lightning when you hit them. Goes on swords.**
 
+**Lava Walker: turns lava beneath you into basalt in a 3-block radius. Like Frost Walker, but for lava. Goes on boots. Get from an E-scroll**
+
+**Reflex: Get Speed 3 when hit. Has a 30-second cooldown. Goes on your leggings. Get from an E-scroll**
+
+**Endurance: Gives Speed 1. Gives Speed 2 if wearing Swift boots. Goes on your leggings. Get from an E-Scroll**
+
+**Swift: Gives Speed 1. Gives Speed 2 if wearing Endurance leggings. Goes on your boots. Get from an E-Scroll**
+
 ## Enchantment Scrolls
 
-**0 to 3 E-Scrolls can be dropped from the Ender Dragon.**
+**0 to 5 E-Scrolls can be dropped from the Ender Dragon.**
 **You can also find them in end city loot chests.**
