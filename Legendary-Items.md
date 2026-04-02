@@ -27,10 +27,6 @@ Invisibility 2, Fire Resistance 2
 
 There is currently only one legendary weapon, the Hyperion.
 
-Hyperion has 10 Attack Damage and a right-click ability to damage
+Hyperion has 10 Attack Damage and an ability where, if you sneak for 3 seconds it damages the three nearest players (excluding the person using the ability), 2 hearts of true damage
 
-every player within 15 blocks, excluding the person with the Hyperion, with 2 hearts of true damage, with a 1-minute cooldown.
-
-If you shift-right click, you will heal 3 hearts, with a 2-minute cooldown
-
-To get it you have to find its guardian and kill it. The guardian is found in a structure within a radius of 0 to 10,000 blocks away from spawn.
+To get it, you have to find its guardian and kill it. The guardian is found in a structure within a radius of 0 to 10,000 blocks away from spawn.
