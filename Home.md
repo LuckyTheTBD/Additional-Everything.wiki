@@ -11,4 +11,6 @@
 
 ### [Legendary Items](https://github.com/LuckyTheTBD/Additional-Everything/wiki/Legendary-Items)
 
+### [Too Expensive Fix](https://github.com/LuckyTheTBD/Additional-Everything/wiki/Too-Expensive-Fix)
+
 
